@@ -1,0 +1,159 @@
+.dashboard {
+  padding: 30px;
+  background: #f4f6fb;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.header-label {
+  background: #ede9fe;
+  color: #6d28d9;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.filter-card {
+  margin-bottom: 25px;
+  border-radius: 14px !important;
+}
+
+.filters {
+  display: flex;
+  gap: 20px;
+  align-items: end;
+  flex-wrap: wrap;
+}
+
+.filters input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 5px;
+  font-family: inherit;
+}
+
+.filters .MuiFormControl-root {
+  min-width: 160px;
+}
+
+.reset-btn {
+  padding: 11px 18px;
+  border: none;
+  background: #6d28d9;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.reset-btn:hover {
+  background: #5b21b6;
+}
+
+.summary-grid {
+  margin-bottom: 25px !important;
+}
+
+.summary-card {
+  border-radius: 14px !important;
+  min-height: 130px;
+  color: white !important;
+}
+
+.summary-card .MuiCardContent-root {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.summary-card p {
+  color: inherit;
+}
+
+.purple {
+  background: linear-gradient(135deg, #8b5cf6, #6d28d9) !important;
+}
+
+.blue {
+  background: linear-gradient(135deg, #60a5fa, #2563eb) !important;
+}
+
+.green {
+  background: linear-gradient(135deg, #4ade80, #15803d) !important;
+}
+
+.orange {
+  background: linear-gradient(135deg, #fb923c, #ea580c) !important;
+}
+
+.charts {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+.chart-card {
+  border-radius: 14px !important;
+  min-width: 0;
+}
+
+.orders-card {
+  border-radius: 14px !important;
+  overflow: hidden;
+}
+
+.orders-card .MuiTableCell-head {
+  font-weight: bold;
+  background: #f3f0ff;
+}
+
+.orders-card .MuiTableRow-root:hover {
+  background: #f9fafb;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 0 5px;
+  color: #777;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .charts {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 15px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filters > div,
+  .filters .MuiFormControl-root {
+    width: 100%;
+  }
+
+  .orders-card {
+    overflow-x: auto;
+  }
+}
